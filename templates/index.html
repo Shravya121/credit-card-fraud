@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fraud Detection</title>
+</head>
+<body>
+    <h2>Credit Card Fraud Detection</h2>
+    <form action="/predict" method="post">
+        <label>Transaction Time:</label><br>
+        <input type="number" step="any" name="time" required><br><br>
+
+        <label>Transaction Amount:</label><br>
+        <input type="number" step="any" name="amount" required><br><br>
+
+        <input type="submit" value="Check Transaction">
+    </form>
+
+    {% if prediction %}
+        <h3>Prediction: {{ prediction }}</h3>
+    {% endif %}
+</body>
+</html>
